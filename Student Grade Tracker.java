@@ -7,6 +7,7 @@ public class StudentGradeTracker {
 
         System.out.print("Enter the number of students: ");
         int numStudents = scanner.nextInt();
+        scanner.nextLine(); // consume the newline left by nextInt()
 
         int[] grades = new int[numStudents];
         String[] studentNames = new String[numStudents];
@@ -18,6 +19,7 @@ public class StudentGradeTracker {
             }
             System.out.print("Enter grade for student " + (i + 1) + ": ");
             grades[i] = scanner.nextInt();
+            scanner.nextLine();
         }
 
         double average = calculateAverage(grades);
